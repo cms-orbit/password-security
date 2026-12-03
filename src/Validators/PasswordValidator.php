@@ -35,7 +35,7 @@ class PasswordValidator
      * @return bool
      * @throws WeakPasswordException
      */
-    public function validate(string $password, $model = null, bool $throwException = null): bool
+    public function validate(string $password, $model = null, ?bool $throwException = null): bool
     {
         if (!config('password-security.enabled')) {
             return true;
